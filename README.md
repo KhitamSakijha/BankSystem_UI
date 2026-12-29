@@ -21,17 +21,11 @@ This project simulates a real-world banking environment through a Command-Line I
 ## 🚀 How to Run
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/YourUsername/Bank-System-UI.git](https://github.com/YourUsername/Bank-System-UI.git)
+   git clone https://github.com/KhitamSakijha/BankSystem_UI.git
 
 2.Open the project in your preferred IDE (VS Code, CLion, or Visual Studio).
 
 3.Compile the main source file.
-
-4.Login using the default credentials:
-
-Username: khitam
-
-Password: 1234
 
 ## 🧠Key Takeaways
 Designed a modular architecture using Classes to ensure code maintainability and scalability.
